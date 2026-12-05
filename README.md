@@ -7,3 +7,5 @@ Entry for [One-Star Review, Written by the Cat](https://make.fun/bounty/u-clever
 # One-Star Review, Written by the Cat
 
 A one-line text entry: a Python program that writes the entry text to /output/entry.txt.
+
+> One star. He worships a glowing box all day, feeds me late, then yells when I nap on his keyboard. Rent paid in fur.
